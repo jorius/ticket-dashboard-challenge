@@ -10,16 +10,19 @@ wire it into the UI so the dashboard renders the tickets.
 
 In order, you should:
 
-1. **Fetch** the data using `fetchTickets()` from `src/data/ticketsApi.ts`.
+1. **Fetch** a page using `fetchTickets(page, size)` from
+   `src/data/ticketsApi.ts`. It resolves with
+   `{ tickets, meta: { page, size, total } }`.
 2. **Build the hook** — manage `loading`, `error`, and the loaded tickets.
 3. **Render** the tickets: wire the hook into `App.tsx`, and fill in the
    `<TicketList />` table body (map over the tickets, render a `<Ticket />`
    row for each, and keep the empty state). The table header is provided.
-4. **Sort, filter and paginate** the tickets (in memory, inside the hook).
+4. **Paginate** via the API (pass `page` / `size` to `fetchTickets` and
+   re-fetch), and **sort / filter** in the hook.
 
 You also own the data model: inspect `src/data/mockTickets.json` and define +
-export your own `Ticket` type from the hook. The data layer hands the tickets
-back as `unknown[]` on purpose.
+export your own `Ticket` type from the hook. The response's `tickets` array
+comes back as `unknown[]` on purpose.
 
 > ⚠️ **The project does not compile on a fresh checkout — this is intentional.**
 > `TicketList.tsx` and `Ticket.tsx` import a `Ticket` type that doesn't exist
@@ -64,7 +67,7 @@ dashboard — that's expected until you implement the hook.
 
 ## Notes
 
-- The mocked `fetchTickets()` resolves after a **2 second** delay, so a
-  loading state is genuinely needed.
+- The mocked `fetchTickets(page, size)` resolves after a **2 second** delay,
+  so a loading state is genuinely needed.
 - The app runs in `<StrictMode>`, so effects run twice in development.
   Handle cleanup accordingly.
