@@ -54,5 +54,237 @@
     "priority": "medium",
     "assignee": "Priya Nair",
     "createdAt": "2026-06-03T13:00:00Z"
+  },
+  {
+    "id": "TCK-1031",
+    "title": "Avatar upload fails for PNG files over 2MB",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Leah Schmidt",
+    "createdAt": "2026-06-02T10:15:00Z"
+  },
+  {
+    "id": "TCK-1032",
+    "title": "Dark mode toggle resets on page reload",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-05-27T19:40:00Z"
+  },
+  {
+    "id": "TCK-1033",
+    "title": "Notifications counter shows negative numbers",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-06-04T08:05:00Z"
+  },
+  {
+    "id": "TCK-1034",
+    "title": "Pagination skips the second page",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-06-04T15:22:00Z"
+  },
+  {
+    "id": "TCK-1035",
+    "title": "Date picker allows selecting weekends",
+    "status": "resolved",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-05-20T12:00:00Z"
+  },
+  {
+    "id": "TCK-1036",
+    "title": "API rate limit error not surfaced to user",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-05-31T07:48:00Z"
+  },
+  {
+    "id": "TCK-1037",
+    "title": "Tooltip flickers on hover in Firefox",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Leah Schmidt",
+    "createdAt": "2026-06-02T21:10:00Z"
+  },
+  {
+    "id": "TCK-1038",
+    "title": "Invoice PDF missing tax breakdown",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-05-15T14:30:00Z"
+  },
+  {
+    "id": "TCK-1039",
+    "title": "Drag-and-drop reorder loses item order",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-06-03T18:55:00Z"
+  },
+  {
+    "id": "TCK-1040",
+    "title": "Email digest sent twice on Mondays",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-05-26T06:35:00Z"
+  },
+  {
+    "id": "TCK-1041",
+    "title": "Empty state illustration not loading",
+    "status": "resolved",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-05-19T09:12:00Z"
+  },
+  {
+    "id": "TCK-1042",
+    "title": "Search input loses focus while typing",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-06-05T11:48:00Z"
+  },
+  {
+    "id": "TCK-1043",
+    "title": "Currency symbol wrong for EU locale",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Leah Schmidt",
+    "createdAt": "2026-06-01T13:27:00Z"
+  },
+  {
+    "id": "TCK-1044",
+    "title": "Keyboard navigation skips modal close button",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-05-30T16:05:00Z"
+  },
+  {
+    "id": "TCK-1045",
+    "title": "Profile changes not saved without refresh",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-06-05T08:40:00Z"
+  },
+  {
+    "id": "TCK-1046",
+    "title": "Long ticket titles break the layout",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-06-02T22:18:00Z"
+  },
+  {
+    "id": "TCK-1047",
+    "title": "Filter chips not removable on touch devices",
+    "status": "resolved",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-05-21T10:50:00Z"
+  },
+  {
+    "id": "TCK-1048",
+    "title": "Webhook retries hammer the endpoint",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-05-12T17:33:00Z"
+  },
+  {
+    "id": "TCK-1049",
+    "title": "Sort by date ignores timezone",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-05-29T14:02:00Z"
+  },
+  {
+    "id": "TCK-1050",
+    "title": "Mobile menu stays open after navigation",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Leah Schmidt",
+    "createdAt": "2026-06-04T20:09:00Z"
+  },
+  {
+    "id": "TCK-1051",
+    "title": "Bulk delete removes wrong selection",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-06-05T15:14:00Z"
+  },
+  {
+    "id": "TCK-1052",
+    "title": "Loading spinner never stops on timeout",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-06-03T09:27:00Z"
+  },
+  {
+    "id": "TCK-1053",
+    "title": "Comment markdown renders raw asterisks",
+    "status": "resolved",
+    "priority": "low",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-05-23T13:41:00Z"
+  },
+  {
+    "id": "TCK-1054",
+    "title": "Two-factor codes rejected near expiry",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-06-04T07:19:00Z"
+  },
+  {
+    "id": "TCK-1055",
+    "title": "Settings page slow to load with many teams",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-06-01T11:33:00Z"
+  },
+  {
+    "id": "TCK-1056",
+    "title": "Toast notifications stack off-screen",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Leah Schmidt",
+    "createdAt": "2026-05-14T18:26:00Z"
+  },
+  {
+    "id": "TCK-1057",
+    "title": "CSV import ignores header row",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-05-28T15:58:00Z"
+  },
+  {
+    "id": "TCK-1058",
+    "title": "Assignee dropdown not alphabetized",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Akira Tanaka",
+    "createdAt": "2026-06-02T16:44:00Z"
+  },
+  {
+    "id": "TCK-1059",
+    "title": "Archived tickets count toward usage quota",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-06-05T19:02:00Z"
   }
 ]
