@@ -1,0 +1,58 @@
+[
+  {
+    "id": "TCK-1024",
+    "title": "Login button unresponsive on Safari",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-05-30T14:12:00Z"
+  },
+  {
+    "id": "TCK-1025",
+    "title": "Export to CSV drops the last row",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-05-29T09:45:00Z"
+  },
+  {
+    "id": "TCK-1026",
+    "title": "Dashboard charts overflow on mobile",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-06-01T17:30:00Z"
+  },
+  {
+    "id": "TCK-1027",
+    "title": "Password reset email never arrives",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Marta Ruiz",
+    "createdAt": "2026-05-28T11:05:00Z"
+  },
+  {
+    "id": "TCK-1028",
+    "title": "Typo in onboarding tooltip",
+    "status": "resolved",
+    "priority": "low",
+    "assignee": "Tomás Herrera",
+    "createdAt": "2026-05-22T08:20:00Z"
+  },
+  {
+    "id": "TCK-1029",
+    "title": "Session expires after 5 minutes of inactivity",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Daniel Owens",
+    "createdAt": "2026-05-18T16:50:00Z"
+  },
+  {
+    "id": "TCK-1030",
+    "title": "Search returns archived tickets by default",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Priya Nair",
+    "createdAt": "2026-06-03T13:00:00Z"
+  }
+]
