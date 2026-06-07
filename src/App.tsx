@@ -8,6 +8,7 @@
 //      count and page size label) from your hook's state.
 
 import { TicketList } from "./components/TicketList";
+// import { LoadingOverlay } from "./components/LoadingOverlay";
 // import { useTickets } from "./hooks/useTickets";
 
 export default function App() {
@@ -25,7 +26,8 @@ export default function App() {
         <p className="app__subtitle">Support queue overview</p>
       </header>
 
-      {/* TODO: render a loading state while the request is in flight. */}
+      {/* TODO: while loading, block the whole UI with the overlay:
+          {loading && <LoadingOverlay />} */}
       {/* TODO: render an error state if the request fails. */}
 
       {/* Replace the empty array with the tickets from your hook. */}

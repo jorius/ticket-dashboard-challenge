@@ -46,8 +46,9 @@ comes back as `unknown[]` on purpose.
 src/
 ├── App.tsx                 # ✏️  wire the hook into the UI
 ├── components/
-│   ├── TicketList.tsx      # ✏️  renders the list
-│   └── Ticket.tsx          # ✏️  renders one ticket
+│   ├── TicketList.tsx      # ✏️  renders the table (body mapping is yours)
+│   ├── Ticket.tsx          # ✏️  renders one ticket row
+│   └── LoadingOverlay.tsx  # ✏️  full-screen blocking spinner (wire to `loading`)
 ├── hooks/
 │   └── useTickets.ts       # 👈  YOUR main deliverable (starts empty)
 └── data/
