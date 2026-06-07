@@ -1,6 +1,8 @@
 // ✏️  EDITABLE — you may change this file freely.
 //
-// Presentational component for a single ticket row.
+// Presentational component for a single ticket — renders ONE table row.
+// You'll render this from TicketList by mapping over the tickets.
+//
 // It expects the `Ticket` type you must define and export from
 // ../hooks/useTickets. Until you do, this file will NOT compile —
 // that's the first thing you need to fix. (`any` is forbidden.)
@@ -12,20 +14,19 @@ type TicketProps = {
 
 export function Ticket({ ticket }: TicketProps) {
   return (
-    <li className="ticket">
-      <div className="ticket__main">
-        <span className="ticket__id">{ticket.id}</span>
-        <span className="ticket__title">{ticket.title}</span>
-      </div>
-      <div className="ticket__meta">
-        <span className={`badge badge--status status--${ticket.status}`}>
-          {ticket.status}
-        </span>
-        <span className={`badge badge--priority priority--${ticket.priority}`}>
+    <tr className="ticket-row">
+      <td className="ticket-row__id">{ticket.id}</td>
+      <td className="ticket-row__title">{ticket.title}</td>
+      <td>
+        <span className={`badge status--${ticket.status}`}>{ticket.status}</span>
+      </td>
+      <td>
+        <span className={`badge priority--${ticket.priority}`}>
           {ticket.priority}
         </span>
-        <span className="ticket__assignee">{ticket.assignee}</span>
-      </div>
-    </li>
+      </td>
+      <td className="ticket-row__assignee">{ticket.assignee}</td>
+      <td className="ticket-row__created">{ticket.createdAt}</td>
+    </tr>
   );
 }

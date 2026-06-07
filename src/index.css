@@ -26,7 +26,7 @@ body {
 }
 
 .app {
-  max-width: 760px;
+  max-width: 860px;
   margin: 0 auto;
   padding: 2.5rem 1.25rem 4rem;
 }
@@ -47,59 +47,59 @@ body {
   font-size: 0.9rem;
 }
 
-.ticket-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-}
-
-.ticket {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  padding: 0.85rem 1rem;
+.ticket-table {
+  width: 100%;
+  border-collapse: collapse;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: 10px;
-}
-
-.ticket__main {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  min-width: 0;
-}
-
-.ticket__id {
-  font-size: 0.72rem;
-  color: var(--text-dim);
-  font-variant-numeric: tabular-nums;
-}
-
-.ticket__title {
-  font-size: 0.95rem;
-  white-space: nowrap;
   overflow: hidden;
-  text-overflow: ellipsis;
+  font-size: 0.9rem;
 }
 
-.ticket__meta {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  flex-shrink: 0;
-}
-
-.ticket__assignee {
-  font-size: 0.8rem;
+.ticket-table thead th {
+  text-align: left;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   color: var(--text-dim);
+  font-weight: 600;
+  padding: 0.7rem 0.9rem;
+  background: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.ticket-table tbody td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+
+.ticket-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ticket-row__id {
+  font-variant-numeric: tabular-nums;
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+
+.ticket-row__assignee,
+.ticket-row__created {
+  color: var(--text-dim);
+  white-space: nowrap;
+}
+
+.ticket-table__empty td {
+  text-align: center;
+  color: var(--text-dim);
+  padding: 2.5rem 0;
 }
 
 .badge {
+  display: inline-block;
   font-size: 0.68rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
@@ -121,10 +121,4 @@ body {
 .priority--low {
   color: var(--low);
   border-color: color-mix(in srgb, var(--low) 40%, transparent);
-}
-
-.empty {
-  color: var(--text-dim);
-  text-align: center;
-  padding: 2.5rem 0;
 }

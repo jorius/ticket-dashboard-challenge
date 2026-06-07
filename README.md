@@ -12,7 +12,9 @@ In order, you should:
 
 1. **Fetch** the data using `fetchTickets()` from `src/data/ticketsApi.ts`.
 2. **Build the hook** — manage `loading`, `error`, and the loaded tickets.
-3. **Render** the tickets in `App.tsx` via `<TicketList />`.
+3. **Render** the tickets: wire the hook into `App.tsx`, and fill in the
+   `<TicketList />` table body (map over the tickets, render a `<Ticket />`
+   row for each, and keep the empty state). The table header is provided.
 4. **Sort, filter and paginate** the tickets (in memory, inside the hook).
 
 You also own the data model: inspect `src/data/mockTickets.json` and define +
