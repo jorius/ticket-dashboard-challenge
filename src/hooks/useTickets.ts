@@ -29,12 +29,51 @@
  *     consume from a component, and be ready to explain your choices.
  * ════════════════════════════════════════════════════════════════════ */
 
-// import { useEffect, useState } from "react";
-// import { fetchTickets } from "../data/ticketsApi";
+import { useEffect, useState } from "react";
+import { fetchTickets } from "../data/ticketsApi";
 
-// TODO: define and export your `Ticket` type here.
+export interface TicketShape {
+  id: string;
+  title: string;
+  status: string;
+  priority: string;
+  assignee: string;
+  createdAt: string;
+}
 
-// TODO: implement and export your `useTickets` hook here.
-export function useTickets() {
-  throw new Error("useTickets() is not implemented yet.");
+interface Params {
+  page: number;
+   size: number;
+}
+
+interface Output {
+  loading: boolean;
+  tickets: TicketShape[];
+  total: number;
+}
+
+export function useTickets({ page, size }: Params): Output {
+  const [loading, setLoading] = useState<boolean>(true);
+  const [tickets, setTickets] = useState<TicketShape[]>([]);
+  const [total, setTotal] = useState<number>(0);
+  // const []
+
+  useEffect(() => {
+    setLoading(true);
+
+    const fetchRequest = async () => {
+      const data = await fetchTickets({ page, size });
+      setLoading(false);
+      setTotal(data.meta.total);
+      setTickets(data.tickets as TicketShape[]);
+    }
+
+    fetchRequest();
+  }, [page]);
+
+  return {
+    loading,
+    tickets,
+    total,
+  }
 }

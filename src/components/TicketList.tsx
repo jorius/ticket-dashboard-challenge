@@ -7,10 +7,10 @@
 // Depends on the `Ticket` type you export from ../hooks/useTickets, so it
 // won't compile until you define it.
 import { Ticket } from "./Ticket";
-import type { Ticket as TicketModel } from "../hooks/useTickets";
+import type { TicketShape } from "../hooks/useTickets";
 
 type TicketListProps = {
-  tickets: TicketModel[];
+  tickets: TicketShape[];
 };
 
 const COLUMN_COUNT = 6;
@@ -29,13 +29,9 @@ export function TicketList({ tickets }: TicketListProps) {
         </tr>
       </thead>
       <tbody>
-        {/*
-          TODO: render the rows.
-          - map over `tickets` and return a <Ticket /> for each one
-          - remember a stable `key`
-          - the <Ticket /> component below already renders a table row
-          - when `tickets` is empty, keep showing the empty row below
-        */}
+        {tickets.map((ticket) => (
+          <Ticket key={`${ticket.id}-${ticket.createdAt}`} ticket={ticket} />
+        ))}
         <tr className="ticket-table__empty">
           <td colSpan={COLUMN_COUNT}>No tickets to show.</td>
         </tr>

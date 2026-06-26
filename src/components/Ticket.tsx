@@ -6,10 +6,10 @@
 // It expects the `Ticket` type you must define and export from
 // ../hooks/useTickets. Until you do, this file will NOT compile —
 // that's the first thing you need to fix. (`any` is forbidden.)
-import type { Ticket as TicketModel } from "../hooks/useTickets";
+import type { TicketShape } from "../hooks/useTickets";
 
 type TicketProps = {
-  ticket: TicketModel;
+  ticket: TicketShape;
 };
 
 export function Ticket({ ticket }: TicketProps) {

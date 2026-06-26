@@ -33,7 +33,7 @@ export type TicketsResponse = {
  * @param size records per page (defaults to 10)
  * @returns a Promise that resolves with the requested page + metadata.
  */
-export function fetchTickets(page = 1, size = 10): Promise<TicketsResponse> {
+export function fetchTickets({ page = 1, size = 10 }): Promise<TicketsResponse> {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       try {
